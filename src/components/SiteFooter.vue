@@ -5,7 +5,7 @@ defineProps({ lang: { type: String, required: true }, page: { type: String, requ
 
 <template>
   <footer class="site-footer">
-    <div class="footer-inner">
+    <div class="page-width footer-inner">
       <div role="group" :aria-label="t.langAria" class="footer-languages">
         <a v-for="code in site.languages" :key="code" :href="pagePath(code, page)" :lang="code" :hreflang="code" :aria-current="code === lang ? 'page' : undefined" class="footer-language">{{ site.nativeNames[code] }}</a>
       </div>

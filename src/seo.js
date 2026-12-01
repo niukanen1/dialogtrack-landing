@@ -1,4 +1,4 @@
-import { site, pagePath, withBase } from './site.js'
+import { site, pagePath, visibleFaq, withBase } from './site.js'
 import { texts } from './translations.js'
 import privacy from './locales/privacy/en.json' with { type: 'json' }
 
@@ -10,7 +10,7 @@ export function escapeHtml(text) {
 
 /** @param {string} lang */
 export function faqItems(lang, pricing = site.features.pricing) {
-  return texts[lang].main.faq.filter(item => pricing || !('price' in item && item.price))
+  return visibleFaq(texts[lang].main.faq, pricing)
 }
 
 /** @param {string} lang @param {string} page */
@@ -48,7 +48,7 @@ export function head(lang, page = 'home') {
       isPartOf: { '@id': website }, about: { '@id': app } },
     { '@type': 'SoftwareApplication', '@id': app, name: site.name, description: seo.description,
       applicationCategory: 'BusinessApplication', operatingSystem: 'macOS 26 or later, Apple Silicon',
-      inLanguage: lang, url, offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' } },
+      inLanguage: lang, url },
     { '@type': 'FAQPage', '@id': url + '#faq', inLanguage: lang,
       mainEntity: faqItems(lang).map((/** @type {{q: string, a: string}} */ item) => ({
         '@type': 'Question', name: item.q, acceptedAnswer: { '@type': 'Answer', text: item.a },

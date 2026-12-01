@@ -1,5 +1,4 @@
-import { onMounted, ref } from 'vue'
-import { pagePath, site } from './site.js'
+import { site } from './site.js'
 
 /** @type {Promise<DialogTrackTurnstile> | undefined} */
 let scriptPromise
@@ -70,38 +69,4 @@ export async function sendSignup(data, lang, container) {
     if (!res.ok) throw new Error('Signup request failed')
   })
   return 'sent'
-}
-
-/** @param {string} lang */
-export function useSignup(lang) {
-  const ready = ref(false)
-  const busy = ref(false)
-  const failed = ref(false)
-  const sent = ref(false)
-  // No endpoint configured: say so instead of pretending the request was accepted.
-  const demo = ref(false)
-  /** @type {import('vue').Ref<HTMLElement | null>} */
-  const challenge = ref(null)
-  onMounted(() => { ready.value = true })
-  /** @param {SubmitEvent} event */
-  async function submit(event) {
-    const form = event.currentTarget
-    if (busy.value || !(form instanceof HTMLFormElement) || !form.reportValidity()) return
-    busy.value = true
-    failed.value = false
-    try {
-      const result = await sendSignup(new FormData(form), lang, challenge.value)
-      if (result === 'demo') {
-        demo.value = true
-        busy.value = false
-        return
-      }
-      sent.value = true
-      window.location.assign(pagePath(lang, 'thanks'))
-    } catch {
-      failed.value = true
-      busy.value = false
-    }
-  }
-  return { ready, busy, failed, sent, demo, challenge, submit }
 }

@@ -17,13 +17,19 @@ export const site = {
   nativeNames,
   /** @type {Record<string, string>} */
   ogLocale: { en: 'en_US', de: 'de_DE', es: 'es_ES', fr: 'fr_FR', it: 'it_IT', pl: 'pl_PL', pt: 'pt_BR', ru: 'ru_RU' },
-  url: origin.origin, base, domain: env.SITE_DOMAIN || '', email: 'hello@' + origin.hostname, port: 4182,
+  url: origin.origin, base, domain: env.SITE_DOMAIN || '', email: 'hello@dialogtrack.com', port: 4182,
   // Search engines may index the site only on its own domain and only after launch (SITE_LIVE=1).
   // Until then every address, the domain included, serves a noindex preview.
   indexable: Boolean(env.SITE_DOMAIN) && env.SITE_LIVE === '1',
   form: { id: 'dialogtrack', endpoint: env.VITE_FORM_ENDPOINT || '', turnstileSiteKey: env.VITE_TURNSTILE_SITEKEY || '' },
-  privacyDraft: true, features: { pricing: env.SITE_PRICING !== '0', inviteTime: false },
+  privacyDraft: true, features: { pricing: env.SITE_PRICING === '1', inviteTime: false },
 }
+
+/** @param {{q: string, a: string, price?: boolean}[]} items */
+export const visibleFaq = (items, pricing = site.features.pricing) => items.filter(item => pricing || !item.price)
+
+/** @param {string} subject */
+export const betaEmail = (subject) => 'mailto:' + site.email + '?subject=' + encodeURIComponent(subject)
 
 /** Path of a page inside the site, without the deployment base: '/', '/de/', '/de/thanks/', '/privacy/'.
  * @param {string} lang @param {string} page */
