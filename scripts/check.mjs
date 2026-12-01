@@ -11,7 +11,6 @@ import privacy from '../src/locales/privacy/en.json' with { type: 'json' }
 const release = process.argv.includes('--release')
 const tokens = new Set()
 const signature = Buffer.from([137, 80, 78, 71, 13, 10, 26, 10])
-let demoMode = false
 let privacyDraft = false
 
 function elements(root) {
@@ -129,9 +128,14 @@ async function checkPage(lang, page) {
   assert.deepEqual(chips.map(n => attr(n, 'lang')), speech.map(s => s.code))
   assert.deepEqual(byAttr(chips, 'aria-pressed', 'true').map(n => attr(n, 'lang')), [lang])
   assert(textContent(byAttr(nodes, 'aria-live', 'polite')[0]).includes(speech.find(s => s.code === lang).sample))
-  const forms = nodes.filter(n => n.tag === 'form')
-  assert.equal(forms.length, 2)
-  demoMode ||= forms.some(n => attr(n, 'data-mode') === 'demo')
+  assert(!nodes.some(n => n.tag === 'form'), `${lang}: the landing page must not collect signups`)
+  const ctas = elements(one('main')).filter(n => n.tag === 'a' && attr(n, 'class')?.split(/\s+/).includes('button-primary'))
+  assert.equal(ctas.length, 2, `${lang}: hero and contact email buttons`)
+  const mailto = 'mailto:hello@dialogtrack.com?subject=' + encodeURIComponent(texts[lang].main.emailSubject)
+  for (const cta of ctas) {
+    assert.equal(attr(cta, 'href'), mailto, `${lang}: beta email recipient and subject`)
+    assert(textContent(cta).includes(texts[lang].main.cta), `${lang}: email button label`)
+  }
 }
 
 for (const lang of site.languages) {
@@ -165,14 +169,13 @@ for (const name of assets.filter(n => n.endsWith('.css'))) {
     await localFile(url.pathname)
   }
 }
-console.log('PASS: 17 prerendered pages, 404, locale links, SEO, FAQ, images, fonts and static assets.')
+console.log('PASS: 17 prerendered pages, 404, locale links, SEO, FAQ, email buttons, images, fonts and static assets.')
 if (release) {
   const issues = []
   if (new URL(site.url).hostname.endsWith('.example')) issues.push('Placeholder site URL: ' + site.url)
   if (!site.domain) issues.push('No custom domain (SITE_DOMAIN).')
   if (!site.indexable) issues.push('SITE_LIVE is not 1: this build is a noindex preview.')
   if (tokens.size) issues.push('Visible bracket placeholders: ' + [...tokens].sort().join(', '))
-  if (demoMode || !site.form.endpoint) issues.push('Form endpoint is not configured (VITE_FORM_ENDPOINT).')
   if (privacyDraft || site.privacyDraft) issues.push('Privacy policy is still a draft.')
   if (issues.length) {
     console.error('Release blocked:\n' + issues.map(issue => '- ' + issue).join('\n'))

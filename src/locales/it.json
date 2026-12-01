@@ -1,317 +1,126 @@
 {
+  "seo": {
+    "title": "DialogTrack — registrazione delle chiamate e sottotitoli in diretta su Mac",
+    "description": "DialogTrack registra l’audio del Mac e del microfono, mostra i sottotitoli in diretta e conserva audio e trascrizioni sul tuo Mac.",
+    "ogTitle": "Le chiamate restano con te",
+    "ogLine": "Registrazioni, sottotitoli e archivio su Mac",
+    "thanksTitle": "Contatta DialogTrack"
+  },
   "main": {
     "navAria": "Sezioni della pagina",
-    "navHow": "Come funziona",
+    "navHow": "Funzioni",
     "navLang": "Lingue",
-    "navPrivacy": "Privacy",
-    "navBeta": "Beta e prezzi",
-    "navFaq": "FAQ",
-    "cta": "Partecipa alla beta",
+    "navNext": "Novità in arrivo",
+    "navFaq": "Domande",
     "langAria": "Lingua del sito",
-    "h1a": "Sottotitoli in tempo reale",
-    "h1mark": "in 25 lingue",
-    "h1b": "per ogni chiamata sul tuo Mac",
-    "heroSub": "DialogTrack registra la tua voce e quella di chi parla con te su Zoom, Meet, Teams, WhatsApp o qualsiasi altra app. I sottotitoli appaiono in tempo reale sotto il notch. Quando riagganci, trovi già le decisioni e le cose da fare. Tutto avviene sul tuo Mac. Nessuna registrazione lascia il computer.",
-    "heroFormAria": "Richiesta di accesso alla beta",
-    "emailLabel": "Email",
-    "heroBtn": "Partecipa alla beta",
-    "sentHero": "Sei nella lista.",
-    "sentLink": "Cosa succede adesso",
-    "fact1": "Beta gratuita",
-    "fact2": "Nessun bot in chiamata",
-    "fact3": "Mac con Apple Silicon, macOS 26+",
-    "mockCaption": "Durante una chiamata su Zoom, l’isola sotto il notch segnala che la registrazione è in corso. Nella finestra dei sottotitoli leggi le battute man mano che vengono pronunciate. A destra si aggiorna la scheda «Punti chiave».",
-    "mockMenu1": "Riunione",
-    "mockMenu2": "Vista",
-    "mockClock": "ven 12:52",
-    "tabTalk": "Conversazione",
-    "tabHigh": "Punti chiave",
-    "speakerA": "Anna",
-    "speakerB": "Voce 2",
-    "mockL1": "Se il team QA dà l’ok, possiamo far uscire la beta venerdì.",
-    "mockL2": "D’accordo. Vediamoci giovedì per ricontrollare tutto.",
-    "mockL3": "Perfetto, stasera vi mando la lista dei controlli",
-    "highUpdated": "Aggiornato alle 12:52",
-    "labelDecision": "Decisione",
-    "labelTask": "Attività",
-    "labelNext": "Prossimo passo",
-    "labelQuestion": "Domanda",
-    "highDecisionText": "La beta esce venerdì se arriva l’ok del team QA",
-    "highTaskText": "Anna manda la lista dei controlli stasera",
-    "highNextText": "Chiamata giovedì per l’ultimo controllo prima del rilascio",
-    "ref1": "riga delle 12:41",
-    "ref2": "riga delle 12:52",
-    "ref3": "riga delle 12:47",
-    "appsLead": "Funziona ovunque tu possa sentire la chiamata:",
-    "apps": [
-      "Zoom",
-      "Google Meet",
-      "Microsoft Teams",
-      "Slack",
-      "WhatsApp",
-      "Telegram",
-      "FaceTime",
-      "Discord",
-      "Webex"
-    ],
-    "howH2": "Segui ogni parola senza prendere appunti",
-    "f1Title": "Sottotitoli in tempo reale sopra ogni app",
-    "f1Text": "La finestra dei sottotitoli resta sopra Zoom o Meet. Le parole appaiono sullo schermo mentre le persone parlano, senza dover scegliere prima la lingua.",
-    "f2Title": "Guarda chi ha detto cosa",
-    "f2Text": "Durante la chiamata l’app distingue le voci e separa gli interventi. Con un clic dai un nome a chi parla e quel nome resta nella registrazione.",
-    "f2L1": "Il budget è approvato fino a fine anno.",
-    "f2L2": "Allora iniziamo dal design.",
-    "f2L3": "D’accordo, i mockup per venerdì.",
-    "f3Title": "Gli appunti della riunione si scrivono da soli",
-    "f3Text": "Argomento, riepilogo, decisioni, attività e domande aperte si aggiornano nel corso della chiamata. Ogni voce rimanda al passaggio da cui è tratta.",
-    "f3DecisionText": "iniziare dal design",
-    "f3TaskText": "mockup per venerdì",
-    "f3QuestionText": "chi segue i test?",
-    "langH2": "Sottotitoli in tempo reale in 25 lingue, senza configurare nulla",
-    "langSub": "DialogTrack riconosce da sé ciascuna di queste lingue. Prima della chiamata non devi scegliere nulla. Scegli una lingua per vedere un sottotitolo di esempio.",
-    "langPickAria": "Lingua del sottotitolo di esempio",
-    "trTitle": "Traduzione in tempo reale",
-    "trText": "Puoi leggere i sottotitoli tradotti mentre ascolti. La traduzione inglese ↔ russo è già disponibile. Durante la beta aggiungeremo altre combinazioni. Indica nella richiesta quella che ti serve.",
-    "afterTitle": "Dopo la chiamata",
-    "a1Title": "Archivio per progetto",
-    "a1Text": "Cerca nel testo e nella traduzione. Seleziona un riferimento temporale per ascoltare l’audio da quel punto.",
-    "a2Title": "Contesto per ChatGPT e Claude",
-    "a2Text": "Con un pulsante copi la conversazione con data, progetto e riferimenti temporali. Incollala in una chat e riprendi il lavoro.",
-    "a3Title": "Esportazione e registrazione schermo",
-    "a3Text": "Esporta il testo in TXT, SRT o VTT. Puoi registrare tutto lo schermo o solo l’area che selezioni.",
-    "prH2": "La registrazione resta sul tuo Mac",
-    "prSub": "Il tuo Mac riconosce il parlato, distingue le voci, traduce e crea i riepiloghi. Non c’è alcun server su cui la registrazione possa finire.",
-    "prMic": "Microfono",
-    "prAudio": "Audio delle chiamate da qualsiasi app",
-    "prMac": "Il tuo Mac",
-    "prOffline": "funziona offline",
-    "prChip1": "Riconoscimento vocale",
-    "prChip2": "Separazione delle voci",
-    "prChip3": "Traduzione",
-    "prChip4": "Riepiloghi e attività",
-    "prArchive": "Audio e testo archiviati sul tuo disco",
-    "prFact1": "Internet serve solo per installare l’app e scaricare i modelli linguistici.",
-    "prFact2": "I log dell’app non contengono il testo delle conversazioni.",
-    "prFact3": "Il testo arriva a ChatGPT o Claude solo se ce lo incolli tu.",
-    "prConsent": "Avvisa chi partecipa che stai registrando la chiamata. È una cortesia e in alcuni Paesi è obbligatorio.",
-    "cmpH2": "DialogTrack e i servizi di appunti in cloud a confronto",
-    "cmpColBot": "Servizi con bot",
-    "cmpColBotSub": "Otter, Fireflies, tl;dv",
-    "cmpColCloud": "Cloud senza bot",
-    "cmpColCloudSub": "Granola",
-    "cmpColUsSub": "sul tuo Mac",
-    "cmpRows": [
+    "cta": "Scrivici per la beta",
+    "heroTag": "Un’app per Mac",
+    "h1a": "Le chiamate restano",
+    "h1b": "con te.",
+    "heroSub": "Leggi i sottotitoli durante la chiamata. Poi ritrova il passaggio che ti serve nell’archivio di DialogTrack.",
+    "heroFact": "Registrazione e trascrizione sul tuo Mac",
+    "preview": "Anteprima del design v2",
+    "heroAlt": "Schermata iniziale di DialogTrack con chiamate recenti, calendario e comandi di registrazione e dettatura, in russo",
+    "release": "Nella versione 1.2.5",
+    "howH2": "Dalla chiamata alla trascrizione",
+    "features": [
       {
-        "label": "Chi entra in chiamata",
-        "a": "Un bot",
-        "b": "Nessuno",
-        "c": "Nessuno"
+        "title": "Registrazione senza bot",
+        "text": "Con le autorizzazioni di macOS, DialogTrack registra l’audio del Mac e del microfono."
       },
       {
-        "label": "Dove viene elaborata la registrazione",
-        "a": "Sui server del servizio",
-        "b": "Sui server del servizio",
-        "c": "Sul tuo Mac"
+        "title": "Sottotitoli in diretta",
+        "text": "Segui la conversazione in una finestra separata. DialogTrack distingue le voci e puoi assegnare loro un nome."
       },
       {
-        "label": "Funziona offline",
-        "a": "No",
-        "b": "No",
-        "c": "Sì"
-      },
-      {
-        "label": "Sottotitoli in tempo reale sopra ogni app",
-        "a": "Non specificato",
-        "b": "Non specificato",
-        "c": "Sì, in 25 lingue"
+        "title": "Punti chiave con fonti",
+        "text": "Configura un modello Ollama locale per ottenere decisioni e attività collegate alle frasi da cui provengono."
       }
     ],
-    "cmpNote": "In base ai siti dei servizi consultati a novembre 2026.",
-    "whoH2": "Per chi passa la giornata in chiamata",
-    "who": [
+    "archiveH2": "Ritrova il passaggio che ti serve",
+    "archiveText": "Organizza le registrazioni per progetto. Cerca in trascrizioni e traduzioni, ascolta da un riferimento temporale o copia un passaggio con il suo contesto.",
+    "archiveAlt": "Bozza scura dell’archivio di DialogTrack con elenco delle chiamate, trascrizione e riferimenti temporali, in russo",
+    "releaseNote": "La versione 1.2.5 segnala le differenze tra la trascrizione in diretta e quella finale e le mostra entrambe. La traduzione dall’inglese al russo conserva meglio nomi e termini.",
+    "langH2": "Riconoscimento vocale in 25 lingue",
+    "langSub": "Scegli una lingua per vedere un esempio di sottotitolo.",
+    "langPickAria": "Lingua dell’esempio",
+    "sampleLabel": "Esempio di sottotitolo",
+    "trTitle": "Traduzione in diretta",
+    "trText": "Tra inglese e russo. Per tradurre serve un pacchetto di lingua installato.",
+    "nextH2": "Cosa arriverà",
+    "nextSub": "Queste funzioni sono in fase di sviluppo. Le anteprime mostrano l’interfaccia in russo con dati di esempio.",
+    "soon": "In arrivo",
+    "upcoming": [
       {
-        "title": "Lavori in più lingue",
-        "text": "Durante una chiamata in tedesco, spagnolo o polacco leggi i sottotitoli in tempo reale. Alla fine ti resta un elenco di cose da fare."
+        "title": "Schermata iniziale",
+        "text": "Avvia una registrazione o una dettatura, riapri le chiamate recenti e guarda i prossimi appuntamenti del calendario collegato."
       },
       {
-        "title": "Conduci interviste e fai ricerca",
-        "text": "Hai citazioni con riferimenti temporali e interventi distinti per voce. Le registrazioni restano a te."
+        "title": "Dettatura con Fn",
+        "text": "Tieni premuto Fn, parla e rilascia il tasto per inserire il testo nel campo attivo.",
+        "alt": "Bozza della cronologia di dettatura di DialogTrack, in russo"
       },
       {
-        "title": "Fai consulenza ai clienti",
-        "text": "Le conversazioni riservate restano fuori dai server di terzi e nessun bot mette a disagio il cliente."
+        "title": "Dizionario delle correzioni",
+        "text": "Salva le correzioni di nomi e termini, così DialogTrack potrà usarle nelle prossime trascrizioni.",
+        "alt": "Bozza del dizionario di DialogTrack con un elenco di correzioni, in russo"
       },
       {
-        "title": "La tua azienda vieta i bot in cloud",
-        "text": "Se le regole di sicurezza tengono i bot fuori dalle chiamate, puoi comunque registrare in locale sul tuo Mac."
+        "title": "Persone",
+        "text": "Trova le chiamate passate con una persona e scopri con quanta sicurezza DialogTrack riconosce una voce familiare.",
+        "alt": "Bozza della sezione Persone di DialogTrack con contatti e chiamate correlate, in russo"
+      },
+      {
+        "title": "«Chi è?» durante la chiamata",
+        "text": "Assegna un nome a una voce direttamente dalla finestra dei sottotitoli in diretta.",
+        "alt": "Bozza dei sottotitoli in diretta con il menu «Chi è?» aperto, in russo"
       }
     ],
-    "betaH2": "Come accedere alla beta",
-    "steps": [
-      {
-        "n": "1",
-        "title": "Invia la richiesta",
-        "text": "Dicci quali app usi per le chiamate e che Mac hai. Basta un minuto."
-      },
-      {
-        "n": "2",
-        "title": "Ricevi l’invito",
-        "text": "Invitiamo poche persone alla volta e ti mandiamo via email il link al programma di installazione per Mac."
-      },
-      {
-        "n": "3",
-        "title": "Scrivi direttamente allo sviluppatore",
-        "text": "Nella chat privata della beta puoi segnalare un problema o proporre un’idea. Ti risponde chi ha sviluppato l’app."
-      }
-    ],
-    "priceTitle": "Prezzi dopo la beta",
-    "freeName": "Gratis",
-    "freeNote": "Per sempre",
-    "freeItems": [
-      "Registrazione di chiamata e microfono",
-      "Sottotitoli in tempo reale",
-      "Trascrizione e archivio con ricerca"
-    ],
-    "proName": "Pro",
-    "proNote": "[PREZZO] € al mese o [PREZZO] € all’anno",
-    "proItems": [
-      "Traduzione in tempo reale",
-      "Punti chiave: decisioni e attività",
-      "Contesto del progetto, export in SRT e VTT",
-      "Registrazione dello schermo"
-    ],
-    "founder": "Chi prova la beta mantiene per sempre uno sconto di lancio su Pro pari a [SCONTO].",
     "faqH2": "Domande frequenti",
     "faq": [
       {
-        "q": "Serve una connessione a internet?",
-        "a": "Solo per installare l’app e scaricare i modelli linguistici. Poi registrazione, trascrizione, traduzione e riepiloghi funzionano offline."
+        "q": "Dove vengono conservate le registrazioni?",
+        "a": "Audio e trascrizioni sono conservati nell’archivio sul tuo Mac. Anche il riconoscimento vocale avviene sul Mac."
       },
       {
-        "q": "Quale Mac mi serve?",
-        "a": "Un Mac con Apple Silicon (M1 o successivo) e macOS 26 o versioni successive. L’app non funziona sui Mac con Intel."
+        "q": "Quale Mac serve per la beta?",
+        "a": "La beta è pensata per i Mac con chip Apple e macOS 26 o successivo."
       },
       {
-        "q": "Quali lingue sono supportate?",
-        "a": "Il riconoscimento vocale copre 25 lingue: bulgaro, ceco, croato, danese, estone, finlandese, francese, greco, inglese, italiano, lettone, lituano, maltese, olandese, polacco, portoghese, rumeno, russo, slovacco, sloveno, spagnolo, svedese, tedesco, ucraino e ungherese. La traduzione in tempo reale funziona già tra inglese e russo. Sono in arrivo altre combinazioni."
+        "q": "Mi serve internet?",
+        "a": "Per scaricare l’app e i modelli. Il riconoscimento avviene in locale. Per tradurre servono le lingue installate, per i riepiloghi un modello locale."
       },
       {
-        "q": "Gli altri vedranno che sto registrando?",
-        "a": "Nessuno entra in chiamata, né bot né partecipanti aggiuntivi. Ti consigliamo comunque di avvisare gli altri che stai registrando. In alcuni Paesi è obbligatorio."
+        "q": "Quali autorizzazioni di macOS servono?",
+        "a": "Per registrare entrambe le fonti, consenti l’accesso al microfono e all’audio di sistema. La cattura dell’audio di sistema dipende dall’app e dalla versione di macOS."
       },
       {
-        "q": "Che differenza c’è rispetto a Otter o Granola?",
-        "a": "Questi servizi elaborano le registrazioni sui loro server. DialogTrack fa tutto sul tuo Mac, mostra i sottotitoli in tempo reale sopra ogni app e capisce 25 lingue."
+        "q": "Come uso la trascrizione dopo una chiamata?",
+        "a": "Apri la registrazione nell’archivio per cercare testo, ascoltare da un riferimento temporale o copiare un passaggio con il suo contesto."
       },
       {
-        "q": "Quanto costa?",
-        "a": "La beta è gratuita. In seguito resterà una versione gratuita e Pro costerà [PREZZO] € al mese. Chi prova la beta avrà uno sconto di lancio.",
+        "q": "Quanto costa DialogTrack?",
+        "a": "[PREZZO]",
         "price": true
       },
       {
-        "q": "Quando riceverò l’invito?",
-        "a": "Apriamo la beta a gruppi per poter rispondere a tutti. Mandiamo il link al programma di installazione all’indirizzo email che indichi nella richiesta."
+        "q": "Come vi contatto per la beta?",
+        "a": "Seleziona «Scrivici per la beta» per aprire una bozza da inviare con la tua app di posta."
       }
     ],
-    "sH2": "Partecipa alla beta di DialogTrack",
-    "sSub": "La beta è gratuita. Le tue risposte ci aiutano a invitarti con il gruppo più adatto.",
-    "sFormAria": "Richiesta dettagliata per la beta",
-    "sEmail": "Email",
-    "sLangs": "Lingue delle tue chiamate",
-    "sLangsPh": "italiano, inglese",
-    "sRole": "Di cosa ti occupi",
-    "roles": [
-      "Lavoro in un team internazionale",
-      "Conduco interviste e faccio ricerca",
-      "Faccio consulenza ai clienti",
-      "Coordino un team o un progetto",
-      "Mi occupo di vendite o selezione",
-      "Studio",
-      "Altro"
-    ],
-    "sMac": "Il tuo Mac",
-    "macs": [
-      "Apple Silicon (M1 o successivo)",
-      "Intel",
-      "Non lo so"
-    ],
-    "sMacos": "Versione di macOS",
-    "macoses": [
-      "macOS 26 o successivo",
-      "macOS 15",
-      "Precedente",
-      "Non lo so"
-    ],
-    "sApps": "App che usi per le chiamate",
-    "formApps": [
-      "Zoom",
-      "Google Meet",
-      "Microsoft Teams",
-      "Slack",
-      "WhatsApp",
-      "Telegram",
-      "Altro"
-    ],
-    "sConsent": "Accetto di ricevere email sulla beta. Posso annullare l’iscrizione con un clic.",
-    "sSubmit": "Invia richiesta",
-    "sSent": "Richiesta ricevuta.",
-    "legalPre": "Inviando il modulo, accetti la nostra",
-    "legalLink": "informativa sulla privacy",
-    "legalPost": ".",
+    "priceTitle": "Prezzi",
+    "pricePlaceholder": "[PREZZO]",
+    "contactH2": "Vuoi provare DialogTrack?",
+    "contactText": "Scrivici per la beta e raccontaci come usi le chiamate nel tuo lavoro.",
+    "emailSubject": "Beta di DialogTrack",
     "footPrivacy": "Informativa sulla privacy",
-    "formError": "Non è stato possibile inviare la richiesta. Riprova.",
-    "formDemo": "Questa è un’anteprima: il modulo non è ancora collegato, non è stato inviato nulla.",
-    "emailExample": "you@example.com",
-    "translationPair": "EN → RU",
-    "copyright": "© 2026",
-    "timecodes": [
-      "12:52",
-      "12:41",
-      "12:47",
-      "04:02",
-      "04:12",
-      "04:20",
-      "06:03"
-    ]
+    "copyright": "© 2026"
   },
   "thanks": {
     "langAria": "Lingua del sito",
-    "home": "Torna al sito",
-    "h1": "Sei nella lista per la beta",
-    "lead": "Ti scriveremo quando inviteremo il prossimo gruppo.",
-    "steps": [
-      {
-        "n": "1",
-        "title": "L’email di invito",
-        "text": "Contiene il link al programma di installazione per Mac e una breve guida ai permessi da concedere e a come attivare i riepiloghi delle riunioni."
-      },
-      {
-        "n": "2",
-        "title": "La tua prima chiamata con i sottotitoli",
-        "text": "Apri DialogTrack prima della chiamata e premi «Registra» sull’isola sotto il notch."
-      },
-      {
-        "n": "3",
-        "title": "La chat privata della beta",
-        "text": "Puoi segnalare un problema o proporre un’idea e ricevere una risposta da chi ha sviluppato l’app."
-      }
-    ],
-    "refTitle": "Vuoi ricevere prima l’invito?",
-    "refText": "Condividi il link con i colleghi. Ogni persona che si iscrive tramite il tuo link ti fa avanzare nella lista.",
-    "refLabel": "Il tuo link di invito",
-    "copy": "Copia",
-    "copied": "Copiato",
-    "refCount": "Inviti tramite il tuo link: 0",
-    "chTitle": "Canale di sviluppo",
-    "chText": "Brevi video sulle nuove funzioni e novità sulla beta in anteprima.",
-    "chBtn": "Apri il canale",
-    "leadTime": "Al momento, il tempo di attesa tra la richiesta e l’invito è di circa [TEMPO]."
-  },
-  "seo": {
-    "title": "Sottotitoli in tempo reale e trascrizione riunioni | DialogTrack",
-    "description": "Sottotitoli in tempo reale in 25 lingue, trascrizione delle riunioni su Zoom, Meet e Teams e appunti con IA sul tuo Mac. In locale, senza bot. Beta gratis.",
-    "ogTitle": "Sottotitoli in tempo reale in 25 lingue per ogni chiamata sul tuo Mac",
-    "ogLine": "In locale · Senza bot · Beta gratuita",
-    "thanksTitle": "Sei nella lista per la beta | DialogTrack"
+    "home": "Torna alla pagina iniziale",
+    "h1": "Contatta DialogTrack",
+    "lead": "Scrivici per la beta di DialogTrack.",
+    "leadTime": "L’attesa tra iscrizione e invito è di circa [TEMPO]."
   }
 }
